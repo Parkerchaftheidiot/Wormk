@@ -1,0 +1,15 @@
+.button-link {
+    display: inline-block; /* Allows setting padding/margin and alignment */
+    padding: 10px 20px;     /* Makes it look like a button */
+    background-color: #007bff; /* Button color */
+    color: white;           /* Text color */
+    text-decoration: none;  /* Removes the default underline */
+    border: none;           /* Removes default button border if applied */
+    border-radius: 5px;     /* Softens the edges */
+    cursor: pointer;        /* Indicates it is clickable */
+    text-align: center;
+}
+
+.button-link:hover {
+    background-color: #0056b3; /* Darker color on hover */
+}
